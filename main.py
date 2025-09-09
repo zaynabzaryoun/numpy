@@ -1,40 +1,40 @@
 import numpy as np
 
-list = [1,2,3,4]
+# list = [1,2,3,4]
 # print(list)
 # print(list[0])
 
-list2 = ["john", 41, [1,3,4,5,], True]
+# list2 = ["john", 41, [1,3,4,5,], True]
 
 # numpy = numeric python
 # array=> ndrray : n-dimenttional array
 
-np1 = np.array([0,1,2,3,4,5,6,7,8,9])
+# np1 = np.array([0,1,2,3,4,5,6,7,8,9])
 # print(np1)
 # print(np1.shape) # size
 
-np2 = np.arange(10)
+# np2 = np.arange(10)
 # print(np2) 
 
-np3 = np.arange(0,10, 2)
+# np3 = np.arange(0,10, 2)
 # print(np3)
 
-np4 = np.zeros(10)
+# np4 = np.zeros(10)
 # print(np4)
 
-np5 = np.zeros((2, 10))
+# np5 = np.zeros((2, 10))
 # print(np5)
 
 # full
 
-np6 = np.full(10, 3)
+# np6 = np.full(10, 3)
 # print(np6)
 
-np7 = np.full((3,4), 6)
+# np7 = np.full((3,4), 6)
 # print(np7)
 
-my_list= [1,5 ,9]
-np8 = np.array(my_list)
+# my_list= [1,5 ,9]
+# np8 = np.array(my_list)
 # print(type(np8))
 
 ## slicing numpy array
@@ -117,12 +117,12 @@ np8 = np.array(my_list)
 # print(f'original array: {np13}')
 # print(f'copy of attay: {np13_copy}') 
 
-np14 = np.array([-2,-1,0,1,2,3,4,5,6,7,8,9])
-print(np14)
-print(np14.shape)
+# np14 = np.array([-2,-1,0,1,2,3,4,5,6,7,8,9])
+# print(np14)
+# print(np14.shape)
 
-np15 = np.array([[1,2,3,4], [5,6,7,8]])
-print(np15.shape)
+# np15 = np.array([[1,2,3,4], [5,6,7,8]])
+# print(np15.shape)
 
 # reshape 2-arrau
 # np16 = np14.reshape(4,3)
@@ -135,3 +135,71 @@ print(np15.shape)
 # # flatten to 1-d array
 # np18= np17.reshape(-1)
 # print(np18)
+
+# iterating n-d array
+# np1 = [1,2,3,4,5]
+# np1 = [[1,2], [1,2], [1,2]]
+# for x in np1:
+#     for y in x:
+#         print(y)
+# np1 = np.array([[1,2], [3,4], [5,6]])
+# np1 = np.array([[[1,2],[3,4]],
+#        [[5,6], [7,8]]])
+
+# for x in np.nditer(np1):
+#     print(x)
+
+## np.sort() numerical
+# np1 = np.array([0, 4, 2,9,5])
+# np1_sorted = np.sort(np1)    ## doesnt change the original one, sorts a copy of original array
+# print(np1_sorted)
+
+# alphabetical
+# np1 = np.array(["Tina", "Aaron", "Zed", "Dara", "tom"]) 
+# np1_sorted = np.sort(np1)
+# print(np1_sorted)
+
+# boolean F/T
+# np1 = np.array([False, True, False, True])
+# np1_sorted = np.sort(np1)
+# print(np1_sorted)
+# print(np1)
+
+# 2-d array
+# np1 = np.array([[7, 2, 1, 4], [4,9,0,2]])
+# np1_sorted = np.sort(np1)
+# print(np1_sorted)
+
+# # searching np arrays
+# np1 = np.array([1,2,3,4,5,6,7,3])
+# x_3 = np.where(np1 == 3)
+# print(x_3) 
+# print(x_3[0])
+
+# return even numbers:
+# even = np.where(np1 % 2 ==0)
+# print(even[0])
+
+# return odds
+# odd = np.where(np1 % 2 ==1)
+# print(odd)
+
+# filtering numpy array with boolean indec list
+# np1 = np.array([0,1,2,3,4,5,6,7,8,9,10])
+# x = [True, True, False, False, False, False, False, False, False, False, False]
+# print(np1[x])
+# filtered = []
+# for thing in np1:
+#     if thing%2==0:
+#         filtered.append(True)
+#     else:
+#         filtered.append(False)
+
+# print(np1[filtered])        
+
+# filtered_boolean = np1 % 2 ==0
+# print(filtered_boolean)
+# print(np1[filtered_boolean])
+
+# print(np1 % 2)
+
